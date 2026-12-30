@@ -1,0 +1,19 @@
+# JetBrains IDE files
+.idea/
+*.iml
+
+# Sensitive test data
+data/users.json
+.env
+.env.*
+*.har
+
+# Generated reports
+reports/*
+!reports/.gitkeep
+
+# Dependencies and temporary files
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
